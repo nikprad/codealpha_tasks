@@ -1,0 +1,79 @@
+{
+  "model_name": "emosense_cnn",
+  "model_path": "D:\\CodeAlpha_Emotion_Recognition\\models\\emotion_cnn.keras",
+  "sample_rate": 16000,
+  "input_shape": [
+    40,
+    94,
+    3
+  ],
+  "class_to_index": {
+    "neutral": 0,
+    "calm": 1,
+    "happy": 2,
+    "sad": 3,
+    "angry": 4,
+    "fearful": 5,
+    "disgust": 6,
+    "surprised": 7
+  },
+  "index_to_class": {
+    "0": "neutral",
+    "1": "calm",
+    "2": "happy",
+    "3": "sad",
+    "4": "angry",
+    "5": "fearful",
+    "6": "disgust",
+    "7": "surprised"
+  },
+  "preprocessing": {
+    "duration_seconds": 3,
+    "trim_top_db": 30,
+    "n_mfcc": 40,
+    "n_fft": 1024,
+    "hop_length": 512
+  },
+  "actor_split": {
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "validation": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "test": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "training": {
+    "epochs_requested": 60,
+    "epochs_completed": 34,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "seed": 42
+  },
+  "test_accuracy": 0.6041666666666666,
+  "training_completed": true
+}
