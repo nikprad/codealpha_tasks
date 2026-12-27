@@ -1,0 +1,5 @@
+{
+  "Logistic Regression": "                  precision    recall  f1-score   support\n\nGood Credit Risk     0.9200    0.4929    0.6419       140\n Bad Credit Risk     0.4320    0.9000    0.5838        60\n\n        accuracy                         0.6150       200\n       macro avg     0.6760    0.6964    0.6128       200\n    weighted avg     0.7736    0.6150    0.6244       200\n",
+  "Decision Tree": "                  precision    recall  f1-score   support\n\nGood Credit Risk     0.8721    0.5357    0.6637       140\n Bad Credit Risk     0.4298    0.8167    0.5632        60\n\n        accuracy                         0.6200       200\n       macro avg     0.6510    0.6762    0.6135       200\n    weighted avg     0.7394    0.6200    0.6336       200\n",
+  "Random Forest": "                  precision    recall  f1-score   support\n\nGood Credit Risk     0.9091    0.3571    0.5128       140\n Bad Credit Risk     0.3793    0.9167    0.5366        60\n\n        accuracy                         0.5250       200\n       macro avg     0.6442    0.6369    0.5247       200\n    weighted avg     0.7502    0.5250    0.5199       200\n"
+}

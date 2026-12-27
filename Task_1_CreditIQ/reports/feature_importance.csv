@@ -1,0 +1,61 @@
+model,feature,importance,method
+Logistic Regression,purpose,4.412238935553698,Absolute logistic coefficient
+Logistic Regression,checking_account_status,2.226569679946122,Absolute logistic coefficient
+Logistic Regression,savings_status,1.8628079578077679,Absolute logistic coefficient
+Logistic Regression,other_debtors,1.7222317326561842,Absolute logistic coefficient
+Logistic Regression,credit_history,1.5602226059231799,Absolute logistic coefficient
+Logistic Regression,property,1.0082183045114799,Absolute logistic coefficient
+Logistic Regression,other_installment_plans,1.002398012039842,Absolute logistic coefficient
+Logistic Regression,employment_since,0.9959613624162369,Absolute logistic coefficient
+Logistic Regression,housing,0.7815440996960735,Absolute logistic coefficient
+Logistic Regression,job,0.5589579982587244,Absolute logistic coefficient
+Logistic Regression,duration_months,0.48763864779920313,Absolute logistic coefficient
+Logistic Regression,installment_rate,0.3343576218165469,Absolute logistic coefficient
+Logistic Regression,telephone,0.30057813427244107,Absolute logistic coefficient
+Logistic Regression,age_years,0.2367647462154959,Absolute logistic coefficient
+Logistic Regression,monthly_amount,0.1894687300005972,Absolute logistic coefficient
+Logistic Regression,amount_per_age,0.06016550359636292,Absolute logistic coefficient
+Logistic Regression,credit_amount,0.05951452919259367,Absolute logistic coefficient
+Logistic Regression,existing_credits,0.05718319812313536,Absolute logistic coefficient
+Logistic Regression,num_dependents,0.05583203576322605,Absolute logistic coefficient
+Logistic Regression,residence_since,0.04175754440996528,Absolute logistic coefficient
+Decision Tree,checking_account_status,0.3501108807291561,Impurity-based importance
+Decision Tree,age_years,0.09062359069021854,Impurity-based importance
+Decision Tree,credit_amount,0.08869632076247148,Impurity-based importance
+Decision Tree,monthly_amount,0.07430976320152362,Impurity-based importance
+Decision Tree,duration_months,0.07314361803062172,Impurity-based importance
+Decision Tree,credit_history,0.06331821886319786,Impurity-based importance
+Decision Tree,amount_per_age,0.06222437549751869,Impurity-based importance
+Decision Tree,other_installment_plans,0.05579532746154465,Impurity-based importance
+Decision Tree,purpose,0.04344293127638926,Impurity-based importance
+Decision Tree,savings_status,0.03258289292133347,Impurity-based importance
+Decision Tree,property,0.03227195719632038,Impurity-based importance
+Decision Tree,other_debtors,0.01785934443249321,Impurity-based importance
+Decision Tree,employment_since,0.007886774695681891,Impurity-based importance
+Decision Tree,installment_rate,0.007734004241529122,Impurity-based importance
+Decision Tree,residence_since,0.0,Impurity-based importance
+Decision Tree,existing_credits,0.0,Impurity-based importance
+Decision Tree,num_dependents,0.0,Impurity-based importance
+Decision Tree,housing,0.0,Impurity-based importance
+Decision Tree,job,0.0,Impurity-based importance
+Decision Tree,telephone,0.0,Impurity-based importance
+Random Forest,checking_account_status,0.1666794595712432,Impurity-based importance
+Random Forest,monthly_amount,0.09273642929484517,Impurity-based importance
+Random Forest,amount_per_age,0.08118863259375847,Impurity-based importance
+Random Forest,credit_amount,0.07955518680574225,Impurity-based importance
+Random Forest,purpose,0.07191252612621885,Impurity-based importance
+Random Forest,duration_months,0.07184252808949051,Impurity-based importance
+Random Forest,age_years,0.06346782757059422,Impurity-based importance
+Random Forest,credit_history,0.050898350476434415,Impurity-based importance
+Random Forest,savings_status,0.04581786583043225,Impurity-based importance
+Random Forest,property,0.04407841559231728,Impurity-based importance
+Random Forest,employment_since,0.04269827927973861,Impurity-based importance
+Random Forest,other_installment_plans,0.030293377376474986,Impurity-based importance
+Random Forest,residence_since,0.027629633645514958,Impurity-based importance
+Random Forest,job,0.02518546361445672,Impurity-based importance
+Random Forest,installment_rate,0.024166733773868587,Impurity-based importance
+Random Forest,housing,0.022631247581522608,Impurity-based importance
+Random Forest,telephone,0.021371910030561984,Impurity-based importance
+Random Forest,other_debtors,0.018410463022936314,Impurity-based importance
+Random Forest,existing_credits,0.010313794713759842,Impurity-based importance
+Random Forest,num_dependents,0.00912187501008882,Impurity-based importance

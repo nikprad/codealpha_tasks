@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="44" viewBox="0 0 180 44" fill="none">
+  <rect width="44" height="44" rx="12" fill="#2563EB"/>
+  <path d="M13 29V24.5C13 20.9 15.9 18 19.5 18H24.5C28.1 18 31 20.9 31 24.5V29" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="22" cy="14" r="4" stroke="white" stroke-width="3"/>
+  <path d="M15 30.5H29" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+  <text x="58" y="20" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">CreditIQ</text>
+  <text x="58" y="34" fill="#AFC0DC" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="500" letter-spacing="0.8">RISK ANALYTICS</text>
+</svg>
